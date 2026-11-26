@@ -25,10 +25,12 @@
 
 ### 3. Siapkan 4 Tangkapan Layar di Folder `bukti/`
 Buat folder `bukti/` di dalam `D:\prak_arsitektur_tugas\bukti\`, jalankan aplikasi dengan `flutter run -d chrome`, lalu ambil 4 tangkapan layar dengan kondisi persis berikut:
-1. **`bukti/mvc_layar_mati.png`**: Layar **Daftar Tugas · MVC**, berisi 2 tugas (`Rancang UI Flutter` tercentang, `Catat hasil pengujian` belum dicentang), ringkasan `1 dari 2 selesai`, dan chip `Belum selesai` tidak aktif (kedua tugas terlihat).
-2. **`bukti/mvc_layar_aktif.png`**: Layar **Daftar Tugas · MVC** dengan data yang sama, chip `Belum selesai` aktif (tercentang), ringkasan tetap `1 dari 2 selesai`, dan hanya `Catat hasil pengujian` yang terlihat.
-3. **`bukti/mvvm_layar_mati.png`**: Layar **Daftar Tugas · MVVM**, berisi 2 tugas yang sama (`1 dari 2 selesai`), dan chip `Belum selesai` tidak aktif.
-4. **`bukti/mvvm_layar_aktif.png`**: Layar **Daftar Tugas · MVVM**, berisi 2 tugas yang sama (`1 dari 2 selesai`), dan chip `Belum selesai` aktif.
+1. **![MVC Filter Mati](bukti/mvc_filter_mati.png)**: Layar **Daftar Tugas · MVC**, berisi 2 tugas (`Rancang UI Flutter` tercentang, `Catat hasil pengujian` belum dicentang), ringkasan `1 dari 2 selesai`, dan chip `Belum selesai` tidak aktif (kedua tugas terlihat).
+2. **![MVC Filter Hidup](bukti/mvc_filter_hidup.png)**: Layar **Daftar Tugas · MVC** dengan data yang sama, chip `Belum selesai` aktif (tercentang), ringkasan tetap `1 dari 2 selesai`, dan hanya `Catat hasil pengujian` yang terlihat.
+3. **![MVVM Filter Mati](bukti/mvvm_filter_mati.png)**: Layar **Daftar Tugas · MVVM**, berisi 2 tugas yang sama (`1 dari 2 selesai`), dan chip `Belum selesai` tidak aktif.
+4. **![MVVM Filter Hidup](bukti/mvvm_filter_hidup.png)**: Layar **Daftar Tugas · MVVM**, berisi 2 tugas yang sama (`1 dari 2 selesai`), dan chip `Belum selesai` aktif.
+5. **![Error MVC](bukti/error_mvc.png)**
+6. **![Error MVVM](bukti/error_mvvm.png)**
 
 ---
 
